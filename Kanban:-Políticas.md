@@ -39,16 +39,18 @@ ou
 ### QA: em andamento
 Somente para itens que modificam código
 - Item designado para dupla ou para pessoa diferente da que fez o desenvolvimento
+- Branch disponível para teste no Heroku
 
 ### Aceitação: em andamento
-- (quando código) Branch mergeado e modificações disponíveis em homologação
 - Interface consistente com os padrões estabelecidos para a aplicação
 - Interface da candidata precisa ser responsiva, da mentoria, não 
 - Critérios de aceitação verificados
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
 - Item selecionado para apresentação no próximo showcase
+- (quando código) Branch mergeado com o master e disponível em homologação
 
 ### Aguardando Deploy
+
 - Item aceito no showcase ou modificações sugeridas no showcase implementadas e disponíveis para deploy
 
 ### Produção Pronto
