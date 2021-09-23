@@ -14,13 +14,13 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
 - Cada card é trabalhado por no máximo uma dupla, outros colegas podem entrar temporariamente para ajudar em alguma questão específica, mas não ficam atribuidos ao card
-- Duplas não pode trabalhar junta mais do que uma semana
+- Dupla não pode trabalhar junta mais do que uma semana
 
 ### Aguardando Code Review
-- Item desenvolvido em par
-- Entrega cobrindo todos os critérios de aceitação identificados
 
 Para itens que envolvem código
+- Item desenvolvido em par
+- Entrega cobrindo todos os critérios de aceitação identificados
 - Todo o código commitado em branch específico
 - Código atualizado contra a última versão do master
 - Testes locais realizados pelos desenvolvedores
@@ -32,20 +32,24 @@ Para itens que envolvem código
 ### Code review: pronto
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
 
+ou
+
+- Item que não coloca código em produção
+
 ### QA: em andamento
 Somente para itens que modificam código
 - Item designado para dupla ou para pessoa diferente da que fez o desenvolvimento
 
 ### Aceitação: em andamento
+- (quando código) Branch mergeado e modificações disponíveis em homologação
 - Interface consistente com os padrões estabelecidos para a aplicação
-- Interface responsiva
+- Interface da candidata precisa ser responsiva, da mentoria, não 
 - Critérios de aceitação verificados
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
-- (quando código) Branch mergeado e modificações disponíveis em homologação
 - Item selecionado para apresentação no próximo showcase
 
 ### Aguardando Deploy
 - Item aceito no showcase ou modificações sugeridas no showcase implementadas e disponíveis para deploy
 
 ### Produção Pronto
-- Item deployado
+- Item deployado em produção
