@@ -1,6 +1,6 @@
 Abaixo os critérios para que os itens de backlog possam ser movidos entre os diferentes estágios.
 
-### Selecionado
+### Priorizados
 - Item priorizado pela PO como necessário dentro dos nossos objetivos prioritários
 
 ### Especificação: em andamento
