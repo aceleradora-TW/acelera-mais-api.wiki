@@ -7,9 +7,11 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 - Dupla designada para identificar critérios de aceitação junto as POs
 
 ### Especificação: pronto
-- Critérios foram elaborados de forma colaborativa com equipe (pelo menos duas pessoas) + POs
-- Todos os critérios de aceitação forem aceitos pelas POs
+- Critérios foram elaborados de forma colaborativa com equipe (pelo menos duas pessoas) + PO
+- Todos os critérios de aceitação foram aceitos pelas PO
 - Item é pequeno o suficiente para ser entregue em uma semana
+- Item categorizado como fácil, médio ou difícil
+- Front e back em cards separados
 
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
