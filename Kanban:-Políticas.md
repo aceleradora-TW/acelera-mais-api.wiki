@@ -3,8 +3,11 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 ### Priorizados
 - Item priorizado pela PO como necessário dentro dos nossos objetivos prioritários
 
+### Melhorias & Débitos Técnicos
+- Melhorias técnicas priorizadas em conjunto com a mentoria técnica
+
 ### Especificação: em andamento
-- Dupla designada para identificar critérios de aceitação junto as POs
+- Dupla designada para identificar critérios de aceitação junto a PO
 
 ### Especificação: pronto
 - Critérios foram elaborados de forma colaborativa com equipe (pelo menos duas pessoas) + PO
@@ -19,7 +22,6 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 - Dupla não pode trabalhar junta mais do que uma semana
 
 ### Aguardando Code Review
-
 Para itens que envolvem código
 - Item desenvolvido em par
 - Entrega cobrindo todos os critérios de aceitação identificados
@@ -27,9 +29,9 @@ Para itens que envolvem código
 - Código atualizado contra a última versão do master
 - Testes locais realizados pelos desenvolvedores
 - Código seguindo as convenções acordadas pela equipe
-- Todo o código que vai para produção passa por code review
 - Quando modificação é significativa, item selecionado ou designado para code review para algum mentor técnico através de um pull request
 - Quando modificação é pequena, code review pode ser feita por alguma outra pessoa de equipe (ou dupla)
+- Branch deployado e funcionando em ambiente beta
 
 ### Code review: pronto
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
@@ -47,13 +49,12 @@ Somente para itens que modificam código
 - Interface consistente com os padrões estabelecidos para a aplicação
 - Interface da candidata precisa ser responsiva, da mentoria, não 
 - Critérios de aceitação verificados
-- Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
+- Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas em stage
 - Item selecionado para apresentação no próximo showcase
 - (quando código) Branch mergeado com o master e disponível em homologação
 
 ### Aguardando Deploy
-
 - Item aceito no showcase ou modificações sugeridas no showcase implementadas e disponíveis para deploy
 
 ### Produção Pronto
-- Item deployado em produção
+- Item deployado em produção (normalmene nas segundas)
