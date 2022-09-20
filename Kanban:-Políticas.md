@@ -22,14 +22,14 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
 - Cada card é trabalhado por no máximo uma dupla, outros colegas podem entrar temporariamente para ajudar em alguma questão específica, mas não ficam atribuidos ao card
-- Dupla não pode trabalhar junta mais do que uma semana
+- Dupla não pode trabalhar junta mais do que uma semana com matriz de pareamento sendo respeitada
 
 ### Aguardando Code Review
 Para itens que envolvem código
 - Item desenvolvido em par
 - Entrega cobrindo todos os critérios de aceitação identificados
 - Todo o código commitado em branch específico
-- Código atualizado contra a última versão do master
+- Código atualizado contra a última versão do main
 - Testes locais realizados pelos desenvolvedores
 - Código seguindo as convenções acordadas pela equipe
 - Quando modificação é significativa, item selecionado ou designado para code review para algum mentor técnico através de um pull request
