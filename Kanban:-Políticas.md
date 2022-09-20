@@ -1,5 +1,8 @@
 Abaixo os critérios para que os itens de backlog possam ser movidos entre os diferentes estágios.
 
+### Objetivos
+- Ojetivos prioritários ordenados em conjunto com a PO
+
 ### Priorizados
 - Item priorizado pela PO como necessário dentro dos nossos objetivos prioritários
 
