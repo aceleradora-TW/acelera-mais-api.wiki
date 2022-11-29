@@ -1,4 +1,4 @@
-## Nodemailer
+## Nodemailer - Troca Credenciais de Email
 * Trocar as credenciais de envio de e-mail
 Nodemailer - Módulo para enviar E-mails automatizados em aplicações Node.js.
 OAuth2 - Autenticação de segurança. Oauth2 permite que o aplicativo armazene e use tokens de autenticação em vez de credenciais de login reais.
