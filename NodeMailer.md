@@ -24,3 +24,33 @@ No ambiente de produção do Heroku é necessário trocar os values do:
 * `NODEMAILER_CLIENT_ID`,
 * `NODEMAILER_CLIENT_SECRET`,
 * `NODEMAILER_REFRESH_TOKEN`,
+
+### Como obter os values
+ #### NODEMAILER_EMAIL
+- Acessar o Google Cloud API da Aceleradora
+- Ir na aba 'Tela de Permissão OAuth' e pegar o email de usuário de teste
+ #### NODEMAILER_PASSWORD
+- Pegar a senha do usuário de teste
+ #### NODEMAILER_REDIRECT_URI
+- https://developers.google.com/oauthplayground
+ #### NODEMAILER_CLIENT_ID & NODEMAILER_CLIENT_SECRET
+- Na API da Aceleradora acesse a aba "Credenciais" e acesse o ID na aba "IDs do cliente OAuth 2.0"
+
+![2022-12-01 (4)](https://user-images.githubusercontent.com/70589176/205082429-8dc16b06-e659-417a-bec4-203a47715446.png)
+
+- Após clicar, aparecerá no lado direito o ID do Cliente e a Secret do cliente
+
+ #### NODEMAILER_REFRESH_TOKEN
+- Acesse o [oauthplayground]( https://developers.google.com/oauthplayground ) e na aba "Select & authorize APIs" adicione a url da API do Gmail (https://mail.google.com)
+- Clique no botão de engrenagem no canto superior direito da página
+
+![image (1)](https://user-images.githubusercontent.com/70589176/205084480-f7a4cb09-d35f-4ff5-97ec-456093e781bf.png)
+
+- Marque a caixa de confirmação "Use your own OAuth credentials" e adicione o ID do Cliente e a Secret do Cliente
+- Volte e clique no botão "authorize APIs"
+
+![image](https://user-images.githubusercontent.com/70589176/205083906-6adbc550-a0dc-404d-a33a-a01535ec223d.png)
+
+- Após isso você será redirecionado para a página do gmail e deverá logar com  o email de usuário de teste
+- Depois você será redirecionado de volta para o oauthplayground e será gerado o "Authorization code"
+- Clique no botão "Exchange authorization code for tokens" e o "Refresh token" será gerado
