@@ -13,7 +13,9 @@
 
 **Finalmente, é importante trabalhar em equipe e colaborar com outros desenvolvedores. Isso pode incluir revisar o código uns dos outros para identificar possíveis erros, discutir soluções para problemas comuns e compartilhar conhecimentos e melhores práticas. Isso ajudará a manter o código de alta qualidade e a resolver bugs rapidamente.**
 
+Material de estudo.
 
-Vídeo utilizado no material de estudo.
- 
 https://www.youtube.com/watch?v=sgESIbJl5Rs
+ 
+https://docs.google.com/presentation/d/1K4v5Fs85BKo5_0wwv3-N_ouxqKk6VX2wIcBdGhz-ltA/edit#slide=id.g1aa9683f82d_0_551
+
