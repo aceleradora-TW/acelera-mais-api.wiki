@@ -50,7 +50,7 @@ Somente para itens que modificam código
 
 ### Aceitação: em andamento
 - Interface consistente com os padrões estabelecidos para a aplicação
-- Interface da candidata precisa ser responsiva, da mentoria, não 
+- ~~Interface da candidata precisa ser responsiva, da mentoria, não~~
 - Critérios de aceitação verificados
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas em stage
 - Item selecionado para apresentação no próximo showcase
